@@ -10,7 +10,7 @@ On the right side of this wiki page, you can navigate through all the modding se
 
 Guide maintained by these people: [SethPDA](https://discord.com/users/SethPDA#1193)
 
-Guide last updated: **2023-Jan-05**
+Guide last updated: **2024-Jan-05**
 
 Works with Game Version:  **1.7.3**
 
