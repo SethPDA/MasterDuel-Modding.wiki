@@ -10,9 +10,9 @@ On the right side of this wiki page, you can navigate through all the modding se
 
 Guide maintained by these people: [SethPDA](https://discord.com/users/SethPDA#1193)
 
-Guide last updated: **2022-Feb-06**
+Guide last updated: **2023-Jan-05**
 
-Works with Game Version:  **1.0.1**
+Works with Game Version:  **1.7.3**
 
 Tested on following platforms: **Steam**
 
@@ -20,11 +20,13 @@ Tested on following platforms: **Steam**
 
 ## Required tools:
 
-**Asset Studio** *v0.16.21* (https://github.com/Perfare/AssetStudio)
+**Asset Studio** *v0.16.47* (https://github.com/Perfare/AssetStudio)
 
-**Unity Assets Advanced Editor** *v1.2 - called Second Release* or the latest *Build* (https://github.com/Igor55x/UAAE)
+**UABE Avalonia** *sixth release* (https://github.com/nesrak1/UABEA/releases/tag/v6)
 
-**Unity Engine 2020.3.18f1** (currently, this is the Unity version of which the game is built with. It may be required in the future to update Unity in order to meet the version of the game's Unity version). (https://unity3d.com/get-unity/download?thank-you=update&download_nid=65149&os=Win)
+**Asset Ripper** *v1.0.3* (https://github.com/AssetRipper/AssetRipper/releases/tag/1.0.3)
+
+**Unity Engine 2020.3.46f1** (currently, this is the Unity version of which the game is built with. It may be required in the future to update Unity in order to meet the version of the game's Unity version). (https://unity.com/releases/editor/archive)
 
 ---
 
@@ -37,3 +39,8 @@ So the Steam version of the game is structured as follows:
 \Yu-Gi-Oh!  Master Duel\masterduel_Data
 ```
 The `masterduel_Data` folder contains music, graphics and code related to the title screen of the game. This sorta works like a launcher for the game (especially on the mobile version). All the cards and other graphics, music, core gameplay is located in `LocalData`. This is what you need to work with. This is also the folder which gets updated when the game tells you that it needs to download some files. If Steam tells you it has an update, it most likely will update the `masterduel_Data` folder. But for this tutorial, let's concentrate on `LocalData` folder.
+
+---
+
+First of all, extract every tool (**Asset Studio** and **UABEA** and **AssetRipper**) and install **Unity** before proceeding. For Unity install, you need to check the Windows Build platform/environment. Unity will also not run without having Unity Hub installed because it needs to check for a license. A free personal license is enough for this guide. You might also need stuff like .Net framework and so on, which I will not go through in this guide. There is plenty of info about that.
+
