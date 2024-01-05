@@ -25,20 +25,15 @@ If you click on an asset, you can preview it in the preview pane.
 
 6. Now open **Unity** and create a new project with the empty template called `3d core`then open it.
 
-7. Go back to **Asset Studio** and take a look at the line of the **`BGM_MENU_02`** item. In the second column called `Container`, it shows where the engine is looking for the files. In my case this is the following text: `assets/resourcesassetbundle/sound/audioclip/bgm/bgm_menu_02.wav` . Take note of this, as you'll need this folder structure in the next step.
-8. Go back to **Unity**, and create this folder structure. At first you'll have only an `Assets` folder which is perfect for us but we need the folders further down the tree. So create a folder in `Assets` called `resourcesassetbundle`. Then create another folder inside `resourcesassetbundle` called `sound` and so on.
-9. When you reached the folder called `bgm`, drag and drop the file you're going to want in the game. In my case, I would like to change the `Deck Edit` music, to the deck music from **Yu-Gi-Oh! Power Of Chaos Joey The Passion**. In the case of music or sound effects, be sure to make them **`.wav`**
-10. Drag and drop the `joeydeck.wav` into the `bgm` folder of the project then click on it.
-11. In the right side of the screen, in the **Inspector** panel, some value changes will be needed so that the game properly plays it. In the case of music, these are the followiing: 
-	>**Load type:** Streaming
-	>
-	>**Compression format:** Vorbis
-	>
-	>**Sample Rate Setting:** Override Sample Rate
-	>
-	>**Sampple Rate:** 48000Hz
-	>
-	>Press Apply.
+7. Go back to **Asset Studio** and go to 
+      > Options -> Export Options
+
+      and set the **Group exported assets by** dropdown to: **container path**
+
+8. Select the files you want to export. In case of mesh editing, you'll need the mesh and most of the time the texture too.
+9. After you exported the files, import them into the Unity project. 
+10. Now go and do any edits to your mesh in a modelling program. If you want, you can entirely replace the mesh but make sure when you save to replace the .obj file that is inside the Unity project to replace it. Now you'll see your new edited mesh in Unity. If your mesh is entirely different, you'll need to replace the texture as well.
+11. 
 12. Now rename your asset from `joeydeck` to **`BGM_MENU_02`** . This is the name of the Asset in game, which we noted in step 5.
 13. In order for **Unity** to properly build the assets, drag and drop your music file into the **Unity** scene and just save it. It doesn't matter if it has a camera or light in the scene, we won't be using that anyway, we just need to make sure so that **Unity** builds our mod files.
 14. Go to 
