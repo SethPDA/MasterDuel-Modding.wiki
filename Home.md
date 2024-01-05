@@ -24,6 +24,7 @@ Tested on following platforms: **Steam**
 
 **UABE Avalonia** *sixth release* (https://github.com/nesrak1/UABEA/releases/tag/v6)
 
+*You'll need this ONLY if you want to mod THE WHOLE GAME. THIS TAKES HOURS to complete.*
 **Asset Ripper** *v1.0.3* (https://github.com/AssetRipper/AssetRipper/releases/tag/1.0.3)
 
 **Unity Engine 2020.3.46f1** (currently, this is the Unity version of which the game is built with. It may be required in the future to update Unity in order to meet the version of the game's Unity version). (https://unity.com/releases/editor/archive)
