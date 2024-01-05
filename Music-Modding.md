@@ -1,3 +1,7 @@
+# OUTDATED BUT STILL WORKS
+
+---
+
 # Changing Music and Sound Effects
 
 So for the sake of this guide, I'm going to mod the game with a custom music, but you can mod it with literally anything since it's all made in Unity.
