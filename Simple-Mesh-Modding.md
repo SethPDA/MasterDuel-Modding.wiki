@@ -1,7 +1,4 @@
-# EDITING IN PROGRESS!!!
-
-
-# Changing Meshes
+# Changing Simple Meshes
 
 ## Steps: ##
 
