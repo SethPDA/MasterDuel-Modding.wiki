@@ -35,11 +35,10 @@ If you click on an asset, you can preview it in the preview pane.
 
 8. Select the files you want to export. In case of mesh editing, you'll need the mesh and most of the time the texture too.
 9. After you exported the files, import them into the Unity project. 
-10. Now go and do any edits to your mesh in a modelling program. If you want, you can entirely replace the mesh but make sure when you save to replace the .obj file that is inside the Unity project to replace it. Now you'll see your new edited mesh in Unity. If your mesh is entirely different, you'll need to replace the texture as well.
-11. 
-12. Now rename your asset from `joeydeck` to **`BGM_MENU_02`** . This is the name of the Asset in game, which we noted in step 5.
-13. In order for **Unity** to properly build the assets, drag and drop your music file into the **Unity** scene and just save it. It doesn't matter if it has a camera or light in the scene, we won't be using that anyway, we just need to make sure so that **Unity** builds our mod files.
-14. Go to 
+10. Now go and do any edits to your mesh in a modelling program. If you want, you can entirely replace the mesh but make sure when you save to replace the .obj file that is inside the Unity project to replace it. Now you'll see your new edited mesh in Unity.
+11. When you imported the mesh you need to set a few things up. Click on it, and tick **Read Write Access**, untick **Optimize Mesh**.
+12. In order for **Unity** to properly build the assets drag and drop your **mesh** file into the **Unity** scene and save it. It doesn't matter if it has a camera or light in the scene, we won't be using that anyway, we just need to make sure so that **Unity** builds our mod files.
+13. Go to 
 	>File -> Build settings -> 
 	>
 	>Platform: PC
@@ -58,67 +57,34 @@ Please note that at this point you might encounter building errors. I will not i
 
 If you would like to check if it has been built correctly, follow along but if you're confident that your build was successful, jump to **Step 18**.
 
-15. When the build is finished, open up **Unity Assets Advanced Editor** or **UAAE** for short.
-16. Open your now built mod's **Data** folder. In my case it's: `X:\SteamLibrary\steamapps\common\MasterDuelMod\MyModProjectBuild\TestYugioh_Data` and open the file called `data.unity3d` with **UAAE**
-	>File -> Open -> 
+14. Open your now built mod's **Data** folder. In my case it's: `X:\SteamLibrary\steamapps\common\MasterDuelMod\MyModProjectBuild\TestYugioh_Data` and open the file called `data.unity3d` with **Asset Studio**
+	>File -> Load file -> 
 	>
 	>`X:\SteamLibrary\steamapps\common\MasterDuelMod\MyModProjectBuild\TestYugioh_Data\data.unity3d`
 
-      It will ask you to decompress the bundle. Just decompress it into the memory since we have only one single music in it right now. 
-      But if you're going to work on a large mod, you may be needed to decompress it normally. 
-      For now, select Memory in the bundle decompression window. Then press the big LOAD button.
-17. Take a look and see if all of your files are there. (We can see the **`BGM_MENU_02`** in the list) If everything's okay, then proceed. Close **UAAE** for now.
+      If everything done correctly, you'll see your mesh in the asset list.
 
-18. Now we have our music in the `sharedassets0.resource` file in the project build folder. We need to replace the correct resource file in order for the game to play it. But first, we need to identify which file do we need. Go back to **Asset Studio** and right click on the file you wanted to mod. In my case it's still **`BGM_MENU_02`** and click `Show original file`. This will open a window where it will show you where these files are located in the game.
+15. Now we have our assets built. Now we need to use them. Open up **UABEA** and open the unity3d file I previously mentioned. Press to decompress it in memory. 
 
-    For this example, it will show this folder: `X:\SteamLibrary\steamapps\common\MasterDuelMod\GameExtract\f7efe7a2\0000\23\230d3279_unpacked`
+16. You'll have a bunch of files there but our main concern is the **sharedassets0.assets** file. Select it and press **Info**.
 
-	>23\230d3279_unpacked
+17. A new window will open where you'll see the assets Unity built for us. We need ONLY our **Mesh**. Find the mesh from the list, click on it and press **Export Raw** and also **Export Dump** . We need both in order for it to work. 
 
-    Take note of the numbered folders in which it is located because that is how we're going to trace it back.
+18. We can close the unity3d file from **UABEA**.
 
-19. In the folder above, you'll see two files. One without any extension, this is the meta file which contains information about the music asset, and the other one is literally the music file with the `.resource` extension. This means that this is the file we need to replace in the game itself. Copy the **NAME** of the `.resource` file. The name not the file itself. In my case it's : `CAB-788321b1ede439deac3186a7331dc35e.resource` and go back to your **build** folder:
-    
-    `X:\SteamLibrary\steamapps\common\MasterDuelMod\MyModProjectBuild\TestYugioh_Data`
-    
-    and then rename your `sharedassets0.resource` file to the filename you just copied.
+19. Now let's figure out which file we need to replace
 
-20. Open up **UAAE** and navigate to the game's directory structure: 
+20. Go back to **Asset Studio** and right click on your mesh and select **Show original file**. This will open File explorer with the file selected. This is the file we need now.
 
-    `X:\SteamLibrary\steamapps\common\Yu-Gi-Oh!  Master Duel\LocalData\f7efe7a2\0000`
-    
-    Here you see a bunch of numbered folders. Now go into the same folder as I mentioned above for you to take note of.
-    That folder structure was in the **`GameExtract`** part but this time, we enter the same folder structure, but in the game itself.
-    In my case it's :
-    `X:\SteamLibrary\steamapps\common\Yu-Gi-Oh!  Master Duel\LocalData\f7efe7a2\0000\23`
-    Right now I will have to look for a file called **`230d3279`** which was also noted above. (**230d3279_unpacked**)
-
-21. Open the found file in **UAAE**
-    It will ask you to decompress the bundle. Just decompress it into the memory since we have only one single music in it right now. But if you're going to work on a large mod, you may be needed to decompress it normally. For now, select Memory in the bundle decompression window. Then press the big LOAD button.
+21. Open the found file in **UABEA**
+    It will ask you to decompress the bundle. Just decompress it into the memory. But if you're going to work on a large mod, you may be needed to decompress it normally. For now, select Memory in the bundle decompression window.
 
 22. At this point we have two items in the dropdown (two only because we are changing a music only in the game. You might have more if you change other things).
 
-23. Select the long numbered item with the `.resource` extension.
+23. Select the long numbered item with no extension. (There is one with .resS extension and the other has no extension). Press **Info**
 
-24. It's very important to do the following, else it won't work. Go back to your built mod's project data folder where you already renamed your `sharedassets0.resource`. In my case, it's already called `CAB-788321b1ede439deac3186a7331dc35e.resource` which I chose from the dropdown as well. Now copy this file into the **UAAE**'s main folder where the main exe is located. For me it's `X:\UAAE-new`. This is crucial because **UAAE** will not read files from other directories only in it's root directory. It may read from other directories when Run as Admin but I didn't test that.
+24. From the list in the new window, select your mesh that you want to replace. Press on **Import Raw** and select the raw file you exported before at step 17. Then press **Import Dump** as well. Then go to File -> Save
 
-25. Press on *Import* and select the freshly copied file. Now you'll see if you click on the dropdown, the `.resource` file has an asterisk alongside it's name, meaning it was modified. Click on it. 
+25. Close this window and you will that the long numbered file has an asterisk at the end. This means it's been modified. press File -> Save again in the main window
 
-26. Now go to 
-	>File -> Save 
-
-	    Be careful! The name of this file MUST BE the name of the file we opened in UAAE !!!
-	    It is that numbered folder. In my case it's `230d3279`.
-	    Be sure to NOT give any extension to the file because it might be difficult to remove it later on.
-	    It should be JUST the numbered name then SAVE.
-
-27. Now depending on where you saved this, go to that folder, in my case it's: `X:\SteamLibrary\steamapps\common\MasterDuelMod\230d3279`
-
-    Copy that file to the game's data folder where we first found that. If you've closed **Asset Studio** along the way, just open it back, load the extracted game's folder, search for your item (**`BGM_MENU_02`**) and then right click to `Show original file`. This will show you the path where you need to copy the file, but instead of copying it in the extraced mod folder, do it into the game's `LocalData` folder. In my case it's: `X:\SteamLibrary\steamapps\common\Yu-Gi-Oh!  Master Duel\LocalData\f7efe7a2\0000\23`
-and overwrite the file. Of course before copying, you can backup the file just in case.
-
-28. Congratulations on your first **Master Duel MOD!** Now open the game, and check it out! Have fun!
-
-# Here is a video link of the MOD in action!
-
-# https://streamable.com/cawjso
+26. Congratulations on your first **Master Duel MOD!** Now open the game, and check it out! Have fun!
