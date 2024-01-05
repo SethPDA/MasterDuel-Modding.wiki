@@ -30,9 +30,9 @@ If you click on an asset, you can preview it in the preview pane.
 
       and set the **Group exported assets by** dropdown to: **container path**
 
-8. Select the files you want to export. In case of mesh editing, you'll need the mesh and most of the time the texture too.
-9. After you exported the files, import them into the Unity project. 
-10. Now go and do any edits to your mesh in a modelling program. If you want, you can entirely replace the mesh but make sure when you save to replace the .obj file that is inside the Unity project to replace it. Now you'll see your new edited mesh in Unity.
+8. Select the files you want and press **Export -> Export selected**. In case of mesh editing, you'll need the mesh and most of the time the texture too.
+9. After you exported the files, import the mesh into the **Unity** project.
+10. Now go and do any edits to your mesh in a modelling program. If you want, you can entirely replace the mesh but make sure when you save to replace the .obj file that is inside the Unity project to replace it. Now you'll see your new edited mesh in Unity. You can also edit the texture in Photoshop or something but that doesn't need importing back into Unity.
 11. When you imported the mesh you need to set a few things up. Click on it, and tick **Read Write Access**, untick **Optimize Mesh**.
 12. In order for **Unity** to properly build the assets drag and drop your **mesh** file into the **Unity** scene and save it. It doesn't matter if it has a camera or light in the scene, we won't be using that anyway, we just need to make sure so that **Unity** builds our mod files.
 13. Go to 
@@ -52,9 +52,7 @@ Press **Build** and choose a folder where to build the files.
 In my case it's `X:\SteamLibrary\steamapps\common\MasterDuelMod\MyModProjectBuild`
 Please note that at this point you might encounter building errors. I will not include fixes for those errors in my guide since there are plenty of tutorial out there for that kind of thing anyway.
 
-If you would like to check if it has been built correctly, follow along but if you're confident that your build was successful, jump to **Step 18**.
-
-14. Open your now built mod's **Data** folder. In my case it's: `X:\SteamLibrary\steamapps\common\MasterDuelMod\MyModProjectBuild\TestYugioh_Data` and open the file called `data.unity3d` with **Asset Studio**
+Optional step 14. Open your now built mod's **Data** folder. In my case it's: `X:\SteamLibrary\steamapps\common\MasterDuelMod\MyModProjectBuild\TestYugioh_Data` and open the file called `data.unity3d` with **Asset Studio**
 	>File -> Load file -> 
 	>
 	>`X:\SteamLibrary\steamapps\common\MasterDuelMod\MyModProjectBuild\TestYugioh_Data\data.unity3d`
@@ -71,17 +69,16 @@ If you would like to check if it has been built correctly, follow along but if y
 
 19. Now let's figure out which file we need to replace
 
-20. Go back to **Asset Studio** and right click on your mesh and select **Show original file**. This will open File explorer with the file selected. This is the file we need now.
+20. Go back to **Asset Studio** and right click on the mesh you want to replace and select **Show original file**. This will open File explorer with the file selected. This is the file we need now.
 
-21. Open the found file in **UABEA**
-    It will ask you to decompress the bundle. Just decompress it into the memory. But if you're going to work on a large mod, you may be needed to decompress it normally. For now, select Memory in the bundle decompression window.
+21. Open the previously found file in **UABEA**. It will ask you to decompress the bundle. Just decompress it into the memory.
 
-22. At this point we have two items in the dropdown (two only because we are changing a music only in the game. You might have more if you change other things).
+22. At this point we have two items in the dropdown.
 
 23. Select the long numbered item with no extension. (There is one with .resS extension and the other has no extension). Press **Info**
 
 24. From the list in the new window, select your mesh that you want to replace. Press on **Import Raw** and select the raw file you exported before at step 17. Then press **Import Dump** as well. Then go to File -> Save
 
-25. Close this window and you will that the long numbered file has an asterisk at the end. This means it's been modified. press File -> Save again in the main window
+25. Close this window and you will see that the long numbered file has an asterisk at the end. This means it's been modified. press File -> Save again in the main window
 
 26. Congratulations on your first **Master Duel MOD!** Now open the game, and check it out! Have fun!
