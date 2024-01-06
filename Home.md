@@ -1,6 +1,13 @@
 # Yu-Gi-Oh! Master Duel Modding homepage!
 
-This Guide will go through the process of creating mods for Yu-Gi-Oh! Master Duel. Currently tested mods are music/sound changes, texture changes and mesh changes. Not tested for anything else yet.
+This Guide will go through the process of creating mods for Yu-Gi-Oh! Master Duel. 
+
+# _**You will need some game development knowledge like mesh modelling, UV unwrapping, shader editing to make mods.**_
+The only mods you don't need gamedev knowledge are for music/sound mods or replacing simple textures. For mesh editing, duel field making and other stuff, you will need that.
+
+
+***
+
 
 On the right side of this wiki page, you can navigate through all the modding sections.
 
