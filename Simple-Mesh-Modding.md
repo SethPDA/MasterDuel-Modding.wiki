@@ -79,8 +79,10 @@ Optional step 14. Open your now built mod's **Data** folder. In my case it's: `X
 
 23. Select the long numbered item with no extension. (There is one with .resS extension and the other has no extension). Press **Info**
 
-24. From the list in the new window, select your mesh that you want to replace. Press on **Import Raw** and select the raw file you exported before at step 17. Then press **Import Dump** as well. Then go to File -> Save
+24. a. From the list in the new window, select your mesh that you want to replace. Press on **Import Raw** and select the raw file you exported before at step 17. Then press **Import Dump** as well. Then go to File -> Save
 
 25. Close this window and you will see that the long numbered file has an asterisk at the end. This means it's been modified. press File -> Save again in the main window
 
 26. Congratulations on your first **Master Duel MOD!** Now open the game, and check it out! Have fun!
+
+If for some reason the texture is black in-game, then go back to Step **24** and instead of **Importing Raw** and **Dump** for the texture, press on Plugins -> Edit Texture, and then Load the required texture, then save everything.
