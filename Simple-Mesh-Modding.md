@@ -34,9 +34,11 @@ If you click on an asset, you can preview it in the preview pane.
 9. After you exported the files, import the mesh into the **Unity** project.
 10. Now go and do any edits to your mesh in a modelling program. If you want, you can entirely replace the mesh but make sure when you save to replace the .obj file that is inside the Unity project to replace it. Now you'll see your new edited mesh in Unity. You can also edit the texture in Photoshop or something but that doesn't need importing back into Unity.
 11. When you imported the mesh you need to set a few things up. Click on it, and tick **Read Write Access**, untick **Optimize Mesh**.
-12. In order for **Unity** to properly build the assets drag and drop your **mesh** file into the **Unity** scene and save it. It doesn't matter if it has a camera or light in the scene, we won't be using that anyway, we just need to make sure so that **Unity** builds our mod files.
+12. In order for **Unity** to properly build the assets drag and drop your **mesh** file into the **Unity** scene and save it. This is to make sure so that **Unity** builds our mod files.
 13. Go to 
 	>File -> Build settings -> 
+	>
+	>Add the scene you just saved to the build
 	>
 	>Platform: PC
 	>
